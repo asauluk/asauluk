@@ -1,4 +1,5 @@
-# Marko Asauľuk
+<h1>Marko Asauľuk / <picture><source media="(prefers-color-scheme: dark)" srcset="./rutenia-2008-dark.svg"><img src="./rutenia-2008-light.svg" alt="Марко Асаулюк" height="32" align="absmiddle"></picture></h1>
+
 /ɑsɑu̯ˈlʲuk/
 
 [LinkedIn](https://www.linkedin.com/in/asauluk/) · [Chess.com](https://www.chess.com/member/vivalasich)
