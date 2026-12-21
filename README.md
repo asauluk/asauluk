@@ -1,4 +1,4 @@
-<h2>Marko Asauľuk │ <picture><source media="(prefers-color-scheme: dark)" srcset="./rutenia-2008-dark.svg"><img src="./rutenia-2008-light.svg" alt="Марко Асаулюк" height="36" align="absmiddle"></picture></h2>
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="./bilingual-final-dark.svg"><img src="./bilingual-final-light.svg" alt="Marko Asauľuk / Ма́рко Асаулю́к" height="44"></picture></h1>
 
 /ɑsɑu̯ˈlʲuk/
 
